@@ -1,4 +1,4 @@
-FENIX ROTATION TRACE - 12/24/2026 10:47:45
+﻿FENIX ROTATION TRACE - 12/24/2026 10:47:45
 
 ===== plugins FILES =====
 C:\Users\REDX\AppData\Local\Programs\FENIX CODE\plugins\fenix-social\init.js [941 bytes]
